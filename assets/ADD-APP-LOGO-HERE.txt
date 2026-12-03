@@ -1,0 +1,1 @@
+Copy the exact de4kt-mark.png image from your Expo app assets folder into this folder. The website is already configured to display it beside the red DE letters. Do not rename it.
